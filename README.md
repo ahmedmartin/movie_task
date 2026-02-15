@@ -8,7 +8,7 @@ this project use flutter version 3.24.3
 
 ## #2 Architecture overview
 
-<span dir="rtl" align="right">
+<span dir="ltr" align="left">
 Architecture & Technologies Used
 
 This project follows Clean Architecture principles to ensure scalability, maintainability, and separation of concerns.
@@ -88,7 +88,7 @@ Why BLoC?
 
 ## #3 security
 
-<span dir="rtl" align="right">
+<span dir="ltr" align="left">
 This project uses a .env file to store sensitive configuration such as API keys and base URLs instead of hardcoding them directly into the source code.
 
 Why Use .env?
